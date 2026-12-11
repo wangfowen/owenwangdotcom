@@ -33,7 +33,7 @@ sections:
         dates: Oct. 2025 – Present
         content:
           - bullets:
-              - Built the PDF processing, MRR submission, and other claims workflows that helped us recover $20M from payers. Ran experiments end to end, from data analysis through full stack development, that boosted retention by over 5%
+              - Built the PDF processing, MRR submission, and other agentic claims workflows that helped us recover $20M from payers. Ran experiments end to end, from data analysis through full stack development, that boosted retention by over 5%
               - Created a toolchain that has let our non-technical teams agentically build over 30 tools to automate their own work with no engineering involvement, cutting the workload we offshore by 50%
               - Built AI-driven dev workflows that auto-approve, correct, and merge PRs deemed low enough risk, increasing our rate of shipping without compromising quality
 
@@ -58,7 +58,8 @@ sections:
           - role: Engineering Manager
             dates: Jun. 2021 – Dec. 2022
             content:
-              - Led and managed the supply engineering group. Oversaw its growth from one team of three to four teams with 9 contractors + 12 FTE across them, from six figures to seven figures MRR (~22% MoM), and from one monolith into multiple microservices.
+              - bullets:
+                  - Led and managed the supply engineering group. Oversaw its growth from one team of three to four teams with 9 contractors + 12 FTE across them, from six figures to seven figures MRR (~22% MoM), and from one monolith into multiple microservices.
               - "During the period of rapid growth:"
               - bullets:
                   - Led hiring efforts for the group. On top of conducting numerous initial screens, introduced new candidate channels and interview formats that were used across the rest of the org
@@ -185,8 +186,8 @@ sections:
       - org: Independent Coursework
         content:
           - bullets:
-              - Created a <a href="http://owenwang.com/scheem" class="print">Scheme-like language</a> in <a href="http://nathansuniversity.com/">Nathan's University</a>'s PL101 course, learning all about parsers, compilers, and interpreters (2012)
-              - Completed the <a href="http://www.ml-class.org/">Machine Learning course</a> from Stanford University Online (2011)
+              - Created a <a href="http://owenwang.com/scheem" class="print">Scheme-like language</a> in Nathan's University's PL101 course, learning all about parsers, compilers, and interpreters (2012)
+              - Completed the Machine Learning course from Stanford University Online (2011)
               - text: Took Calculus III and Differential Equations (MA 242 and 341) at North Carolina State University as supplementary courses in high school (2009)
                 hidden: true
 
@@ -195,7 +196,7 @@ sections:
       - org: Cheff's Table
         content:
           - bullets:
-              - Run a <a href="https://cheffstable.com/">series</a> of home cooked tasting menus that educate through food
+              - Run a series of home cooked tasting menus that educate through food
               - The most recent iteration fed 48 people across three seatings of twelve courses. We made close to 600 dishes for it over two days
               - The 2023 menu taught about food's impact on carbon emissions. I wrote an accompanying <a href="https://www.owenwang.com/blog/we-are-what-we-eat" class="print">blog post</a>
               - text: Set up the website, tooling for hosts to upload talks, tooling and documentation for getting new branches started easily
