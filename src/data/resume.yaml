@@ -15,7 +15,7 @@ summary:
   title: SKILLS SUMMARY
   paragraphs:
     - >-
-      I'm a full stack developer with over 12 years of cumulative work experience.
+      I'm a full stack developer with over 13 years of cumulative work experience.
       I've worked on a range of topics from designing scalable systems
       to analyzing big data, across big tech and early stage startups.
       I'm proficient in Javascript (React, Typescript, Node, React Native),
@@ -27,6 +27,16 @@ summary:
 sections:
   - title: WORK EXPERIENCE
     entries:
+      - org: Fay
+        href: https://www.faynutrition.com/
+        role: Engineering
+        dates: Oct. 2025 – Present
+        content:
+          - bullets:
+              - Built the PDF processing, MRR submission, and other claims workflows that helped us recover $20M from payers. Ran experiments end to end, from data analysis through full stack development, that boosted retention by over 5%
+              - Created a toolchain that has let our non-technical teams agentically build over 30 tools to automate their own work with no engineering involvement, cutting the workload we offshore by 50%
+              - Built AI-driven dev workflows that auto-approve, correct, and merge PRs deemed low enough risk, increasing our rate of shipping without compromising quality
+
       - org: Artyc
         href: https://shipartyc.com/
         role: Staff Software Engineer
@@ -180,7 +190,7 @@ sections:
               - text: Took Calculus III and Differential Equations (MA 242 and 341) at North Carolina State University as supplementary courses in high school (2009)
                 hidden: true
 
-  - title: EXTRACURRICULARS
+  - title: PERSONAL PROJECTS
     entries:
       - org: Cheff's Table
         content:
